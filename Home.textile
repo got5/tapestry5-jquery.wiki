@@ -1,3 +1,5 @@
 Welcome to the tapestry5-jquery wiki!
 
 [[FAQ]]
+
+[[Creating a component mixin for tapestry5 jquery]]
