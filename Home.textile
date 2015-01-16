@@ -3,12 +3,3 @@ Welcome to the tapestry5-jquery wiki!
 [[FAQ]]
 
 [[Creating a component mixin for tapestry5 jquery]]
-
-# Maven Support
-
-## Install
-
-```
-mvn clean install //with tests
-mvn clean install -DskipTests //without tests
-```
